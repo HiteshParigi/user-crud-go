@@ -1,0 +1,14 @@
+# update
+curl -X PUT http://localhost:3000/users/2 -H "Content-Type: application/json" -d '{"name": "hitesh","dob":"2004-08-07T00:00:00Z"}'
+
+# get
+curl -X GET http://localhost:3000/users/2
+
+# list all
+curl -X GET http://localhost:3000/users
+
+# create
+curl -X POST http://localhost:3000/users  -H "Content-Type: application/json"  -d '{"name": "hitesh", "dob":"2002-08-07T00:00:00Z"}'
+
+# delete
+curl -X DELETE http://localhost:3000/users/1
